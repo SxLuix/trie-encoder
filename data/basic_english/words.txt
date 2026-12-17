@@ -1,0 +1,7 @@
+ca
+car
+cat
+cats
+dog
+door
+zebra

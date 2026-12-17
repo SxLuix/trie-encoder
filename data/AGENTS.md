@@ -1,0 +1,1 @@
+A directory containing static examples of data to be used by test/. Each directory within data is a different input for the entire package.
